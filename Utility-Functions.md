@@ -5,7 +5,7 @@ In this package, Utility functions are those which uses as helping hand. There a
 ## Typing On
 Typing on creates a typing-on indicator on the messenger platform. The function takes the waiting period as a parameter. However, if any messages are sent in between the waiting timeframe, the typing-on icon will disappear. The typing-on indicator will stay on hovering for 30 seconds max. 
 
-[Reference](https://developers.facebook.com/docs/messenger-platform/send-messages/sender-actions)
+[Reference] is here. (https://developers.facebook.com/docs/messenger-platform/send-messages/sender-actions)
 
 ### How to create a payload for **Typing On**:
 
@@ -24,7 +24,7 @@ Now, I just have to send the _typing_on_payload_ to the messenger platform using
 
 Marked Seen functions marked the last message as seen so that the user does not feel ignored.
 
-[Reference](https://developers.facebook.com/docs/messenger-platform/send-messages/sender-actions)
+[Reference] is here. (https://developers.facebook.com/docs/messenger-platform/send-messages/sender-actions)
 
 ### How to create a payload for **Marked Seen**:
 
