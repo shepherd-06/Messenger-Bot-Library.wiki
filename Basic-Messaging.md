@@ -45,17 +45,20 @@ Reference: [URL](https://developers.facebook.com/docs/messenger-platform/send-me
 
 ### How to create Quick Replies payload
 
-Quick Replies payload creation needs two steps. In the first step, we need to create quick replies options. There has to be a minimum of 2 and a maximum of 13 buttons (options) in each quick replies. Quick Replies template needs this buttons to send in a list, so you would have to save each button's payload into a list. Quick replies have lots of constraints and all of them are given in detail below.
+Quick Replies payload creation needs two steps. In the first step, we need to create quick replies options. There has to be a minimum of 2 and a maximum of 13 buttons (options) in each quick replies. Quick Replies template needs these buttons to send in a list, so you would have to save each button's payload into a list. Quick replies have lots of constraints and all of them are given in detail below.
+
+#### Step # 1
 
 ```
 from messenger_bot.template.template_quick_reply import QuickReply
 quick_reply = QuickReply(user_id="1234")
 quick_replies_element = list()
-element = quick_reply.quick_reply_create(content_type="text", title_text="Hello world", payload = "custom_data", image_url = "https://example.com/")
+element = quick_reply.quick_reply_create(content_type="text", title_text="Hello world", 
+                                         payload = "custom_data", image_url = "https://example.com/")
 quick_replies_element.append(element)
 ```
 
-Explanation: 
+##### Explanation: 
 quick_reply_create functions take four parameters, content_type, title_text, payload and image_url.
 
 1. content_type = content_type declares the type of this quick_reply_element. It could be **text, user_phone_number and user_email**. 
@@ -71,3 +74,4 @@ quick_reply_create functions take four parameters, content_type, title_text, pay
 
 4. image_url = **Optional** if title_text is not empty. URL of an image to display on the quick reply button for text quick replies. Image should be a minimum of 24px x 24px. Larger images will be automatically cropped and resized.
 **Required** if the title_text is an empty string.
+
