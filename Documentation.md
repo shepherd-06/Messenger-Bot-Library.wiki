@@ -14,7 +14,7 @@ Only validation error messages will be logged and printed out on the terminal.
 
 To keep things simple, each and every function of this package have the same name as the Facebook Messenger platform. Each function also has the URL to the same documentation from Facebook.
 
-1. Utility Functions:
+1. [Utility Functions](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions):
 > * Typing On
 > * Marked Seen
 2. Basic Messaging:
