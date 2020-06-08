@@ -10,7 +10,10 @@ Finally, the logging has been handled using python's standard logging library. I
 
 Only validation error messages will be logged and printed out on the terminal.
 
-Documentation:
+## Documentation:
+
+To keep things simple, each and every function of this package have the same name as the Facebook Messenger platform. Each function also has the URL to the same documentation from Facebook.
+
 1. Utility Functions:
 > * Typing On
 > * Marked Seen
