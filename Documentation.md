@@ -17,7 +17,7 @@ To keep things simple, each and every function of this package have the same nam
 1. [Utility Functions](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions):
 > * Typing On
 > * Marked Seen
-2. Basic Messaging:
+2. [Basic Messaging](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging):
 > * Echo Back
 > * Quick Reply
 3. Templates:
