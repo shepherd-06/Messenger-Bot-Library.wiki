@@ -38,4 +38,18 @@ Right now, bizarro has support for the following
 
 Attachment sending is not enabled in any other buttons or template right now. They will be rolled out in upcoming versions.
 
-The documentation of this project is on the wiki page.
+## Future Support
+
+There is **no ETA** when these functions will be available! 
+
+1. Template
+> * Media Template
+> * Receipt Template
+> * Airline Boarding Pass Template
+> * Airline Check-in Template
+> * Airline Itenary Template
+> * Airline Update Template
+
+2. Button
+> * Log In Button
+> * Log Out Button
