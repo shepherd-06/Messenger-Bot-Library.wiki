@@ -28,8 +28,8 @@ Right now, bizarro has support for the following
 3) [Typing On](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#typing-on)
 4) [Marked Seen](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#marked-seen)
 5) Button
-    1) Postback Button
-    2) [URL Buttons](https://github.com/p1r-a-t3/FB_Bot/wiki/URL-Button)
+    1) [Postback Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Postback-Button)
+    2) [URL Button](https://github.com/p1r-a-t3/FB_Bot/wiki/URL-Button)
     3) Call Button
 6) Template
     1) [Button Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Button-Template)
