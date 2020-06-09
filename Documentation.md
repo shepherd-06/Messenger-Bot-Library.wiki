@@ -27,4 +27,4 @@ To keep things simple, each and every function of this package have the same nam
 4. Buttons:
 > * [Postback Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Postback-Button)
 > * [URL Button](https://github.com/p1r-a-t3/FB_Bot/wiki/URL-Button)
-> * Call Buttons
+> * [Call Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Call-Button)
