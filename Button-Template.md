@@ -3,6 +3,7 @@ Message templates offer a way for you to offer a richer in-conversation experien
 # Button Template
 
 The button template allows you to send a structured message that includes text and buttons. The button template sends a text message with up to **three attached buttons**. This template is useful for offering the message recipient options to choose from, such as pre-determined responses to a question, or actions to take.
+Reference: [Check here](https://developers.facebook.com/docs/messenger-platform/reference/templates/button)
 
 ## How to work with Button Template
 
