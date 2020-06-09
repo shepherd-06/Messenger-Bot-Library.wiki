@@ -30,7 +30,7 @@ Right now, bizarro has support for the following
 5) Button
     1) [Postback Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Postback-Button)
     2) [URL Button](https://github.com/p1r-a-t3/FB_Bot/wiki/URL-Button)
-    3) Call Button
+    3) [Call Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Call-Button)
 6) Template
     1) [Button Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Button-Template)
     2) [Generic Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Generic-Template)
