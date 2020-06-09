@@ -7,7 +7,7 @@
 3. Templates:
 > * [Button Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Button-Template)
 > * [Generic Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Generic-Template)
-4. Buttons:
+4. [Buttons](https://github.com/p1r-a-t3/FB_Bot/wiki/Buttons):
 > * Postback Buttons
 > * URL Buttons
 > * Call Buttons
