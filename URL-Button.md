@@ -68,7 +68,8 @@ Default action option is used in templates mostly
 from messenger_bot.buttons.button_generator import Button
 btn = Button()
 default_action_payload = btn.create_url_button(title="default_action", url = "https://google.com", is_default_action=True)
-print(default_action_payload)                                                                                      >>> {'type': 'web_url', 'url': 'https://google.com', 'webview_height_ratio': 'full'}
+print(default_action_payload)
+>>> {'type': 'web_url', 'url': 'https://google.com', 'webview_height_ratio': 'full'}
 ```
 
 The title has been omitted in default_action payload. The default action also supports messenger extension. The payload is similar to above, except title is not required.
