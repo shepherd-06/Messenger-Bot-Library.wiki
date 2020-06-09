@@ -1,7 +1,7 @@
-1. [Utility Functions](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions):
+1. Utility Functions:
 > * [Typing On](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#typing-on)
 > * [Marked Seen](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#marked-seen)
-2. [Basic Messaging](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging):
+2. Basic Messaging:
 > * [Echo Back](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging#echo-back)
 > * [Quick Reply](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging#quick-replies)
 3. Templates:
