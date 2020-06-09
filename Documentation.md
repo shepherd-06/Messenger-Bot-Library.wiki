@@ -25,6 +25,6 @@ To keep things simple, each and every function of this package have the same nam
 > * [Generic Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Generic-Template)
 > * ~~List Template~~ (Deprecated)
 4. Buttons:
-> * Postback Buttons
-> * URL Buttons
+> * [Postback Button](https://github.com/p1r-a-t3/FB_Bot/wiki/Postback-Button)
+> * [URL Button](https://github.com/p1r-a-t3/FB_Bot/wiki/URL-Button)
 > * Call Buttons
