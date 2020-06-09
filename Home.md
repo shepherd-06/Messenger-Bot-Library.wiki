@@ -24,17 +24,17 @@ It's a PyPI package (**https://pypi.org/project/bizarro/**). So
 Right now, bizarro has support for the following 
 
 1) [Echo Back (Simple text reply)](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Basic-Messaging#echo-back)
-2) [Quick Reply](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Basic-Messaging#quick-replies)
-3) [Typing On](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Utility-Functions#typing-on)
-4) [Marked Seen](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Utility-Functions#marked-seen)
-5) Button
+2) [Typing On](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Utility-Functions#typing-on)
+3) [Marked Seen](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Utility-Functions#marked-seen)
+4) Button
     1) [Postback Button](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Postback-Button)
     2) [URL Button](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/URL-Button)
     3) [Call Button](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Call-Button)
-6) Template
+5) Template
     1) [Button Template](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Button-Template)
     2) [Generic Template](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Generic-Template)
-    3) ~~List Template~~ ([List Template was deprecated on July 29, 2019](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list/))
+    3) [Quick Reply Template](https://github.com/p1r-a-t3/Messenger-Bot-Library/wiki/Quick-Reply-Template)
+    4) ~~List Template~~ ([List Template was deprecated on July 29, 2019](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list/))
 
 Attachment sending is not enabled in any other buttons or template right now. They will be rolled out in upcoming versions.
 
