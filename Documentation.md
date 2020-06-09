@@ -15,15 +15,15 @@ Only validation error messages will be logged and printed out on the terminal.
 To keep things simple, each and every function of this package have the same name as the Facebook Messenger platform. Each function also has the URL to the same documentation from Facebook.
 
 1. [Utility Functions](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions):
-> * Typing On
-> * Marked Seen
+> * [Typing On](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#typing-on)
+> * [Marked Seen](https://github.com/p1r-a-t3/FB_Bot/wiki/Utility-Functions#marked-seen)
 2. [Basic Messaging](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging):
-> * Echo Back
-> * Quick Reply
+> * [Echo Back](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging#echo-back)
+> * [Quick Reply](https://github.com/p1r-a-t3/FB_Bot/wiki/Basic-Messaging#quick-replies)
 3. Templates:
-> * Button Template
-> * Generic Template
-> * List Template
+> * [Button Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Button-Template)
+> * [Generic Template](https://github.com/p1r-a-t3/FB_Bot/wiki/Generic-Template)
+> * ~~List Template~~ (Deprecated)
 4. Buttons:
 > * Postback Buttons
 > * URL Buttons
